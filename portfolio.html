@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Munirah Hamza — Motion Graphic Designer</title>
+  <meta name="description" content="Full portfolio of Munirah Hamza — motion graphics, logo animation, brand identity and promotional videos.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Portfolio | Munirah Hamza — Motion Graphic Designer">
+  <meta property="og:description" content="Full portfolio of Munirah Hamza — motion graphics, logo animation, brand identity and promotional videos.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_SA">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ══ LOADER ══ -->
+<div class="loader-screen" id="loader">
+  <div class="loader-content">
+    <img src="imgs-logo/main-logo.jpeg" alt="Purples" class="loader-logo-img">
+    <div class="loader-name">Munirah Hamza · Motion Designer</div>
+    <div class="loader-bar-wrap"><div class="loader-bar" id="loaderBar"></div></div>
+  </div>
+</div>
+
+<!-- ══ NAVBAR ══ -->
+<nav class="navbar scrolled" id="navbar">
+  <a href="index.html" class="nav-logo">
+    <img src="imgs-logo/main-logo.jpeg" alt="Purples Logo" class="nav-logo-img">
+  </a>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="portfolio.html" class="active">Portfolio</a>
+    <a href="index.html#about">About</a>
+    <a href="index.html#cv">Resume</a>
+    <a href="certificates.html">Certificates</a>
+    <a href="index.html#contact">Contact</a>
+  </div>
+  <div class="nav-actions">
+    <button class="theme-toggle" id="themeToggle" title="Toggle theme">
+      <i class="fas fa-moon"></i>
+    </button>
+  </div>
+  <button class="nav-mob-btn" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ══ PAGE HERO ══ -->
+<section class="page-hero">
+  <p class="sec-label" style="justify-content:center;" data-aos="fade-up">My Work</p>
+  <h1 class="sec-title fade-up" style="font-size:clamp(2.5rem,7vw,5rem);">
+    Portfolio <span class="gradient-text">Showcase</span>
+  </h1>
+  <p class="sec-desc fade-up" style="margin:1rem auto 0;text-align:center;">
+    Every frame tells a story — explore my motion graphic projects, animations and brand identities.
+  </p>
+</section>
+
+<!-- ══ FILTER BAR ══ -->
+<div class="filter-bar fade-up">
+  <button class="filter-btn active" data-filter="all">All Projects</button>
+  <button class="filter-btn" data-filter="motion">Motion Graphics</button>
+  <button class="filter-btn" data-filter="animation">Animation</button>
+  <button class="filter-btn" data-filter="brand">Brand Identity</button>
+  <button class="filter-btn" data-filter="event">Events</button>
+  <button class="filter-btn" data-filter="design">Design</button>
+</div>
+
+<!-- ══════════════════════════════════════
+     PROJECT SECTIONS
+══════════════════════════════════════ -->
+
+<!-- 1. الإعلان الترويجي الطويل -->
+<section class="proj-section" data-cat="motion brand">
+  <div class="proj-inner">
+    <div class="proj-info-block fade-left">
+      <div class="proj-num">01</div>
+      <div class="proj-cat">Motion Graphics · Brand</div>
+      <h2 class="proj-title">الإعلان الترويجي المتكامل</h2>
+      <p class="proj-desc">
+        فيديو ترويجي احترافي ومتكامل يجمع بين قوة الموشن جرافيك والسرد القصصي البصري.
+        يعكس هذا المشروع مهارة عالية في التصميم الحركي وتوظيف المؤثرات البصرية والصوتية
+        بأسلوب يخدم الرسالة التسويقية بشكل فعّال ومؤثر.
+      </p>
+      <div class="proj-tools">
+        <span class="tool">After Effects</span>
+        <span class="tool">Premiere Pro</span>
+        <span class="tool">Audition</span>
+        <span class="tool">Illustrator</span>
+      </div>
+    </div>
+    <div class="proj-media-box fade-right">
+      <!-- بعد رفع الفيديو على YouTube: استبدلي YOUR_VIDEO_ID بالرقم الموجود في الرابط -->
+      <div class="yt-placeholder">
+        <i class="fab fa-youtube"></i>
+        <div class="yt-label">ارفعي الفيديو على YouTube ثم ضعي الـ ID هنا</div>
+        <div class="yt-code">youtube.com/watch?v=<strong>YOUR_VIDEO_ID</strong></div>
+      </div>
+      <!-- بعد الرفع احذفي div.yt-placeholder وافعلي uncomment للكود أدناه:
+      <iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID?rel=0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture"
+              allowfullscreen></iframe>
+      -->
+    </div>
+  </div>
+</section>
+
+<!-- 2. Bouncy Logo -->
+<section class="proj-section" data-cat="animation">
+  <div class="proj-inner">
+    <div class="proj-info-block fade-left">
+      <div class="proj-num">02</div>
+      <div class="proj-cat">Logo Animation</div>
+      <h2 class="proj-title">Bouncy Logo Animation</h2>
+      <p class="proj-desc">
+        A dynamic and energetic logo animation using the Bouncy style — bringing brand identity
+        to life with fluid motion, playful physics and smooth transitions.
+        This project demonstrates advanced knowledge of timing, easing and expression-based animation in After Effects.
+      </p>
+      <div class="proj-tools">
+        <span class="tool">After Effects</span>
+        <span class="tool">Motion 2</span>
+        <span class="tool">Illustrator</span>
+      </div>
+    </div>
+    <div class="proj-media-box fade-right">
+      <video src="motion graphic designer/Portfolio/01 - Bouncy Logo.mp4"
+             autoplay controls muted loop playsinline preload="auto"></video>
+    </div>
+  </div>
+</section>
+
+<!-- 3. يوم التأسيس -->
+<section class="proj-section" data-cat="event motion">
+  <div class="proj-inner">
+    <div class="proj-info-block fade-left">
+      <div class="proj-num">03</div>
+      <div class="proj-cat">Event · Motion Graphics</div>
+      <h2 class="proj-title">يوم التأسيس — أكاديمية أنس</h2>
+      <p class="proj-desc">
+        مشاركة احتفالية بمناسبة يوم التأسيس السعودي في أكاديمية أنس للفنون البصرية.
+        يتميز هذا العمل بتصميم حركي يعكس الهوية الوطنية السعودية من خلال ألوان وعناصر
+        بصرية مستوحاة من التراث والتاريخ.
+      </p>
+      <div class="proj-tools">
+        <span class="tool">After Effects</span>
+        <span class="tool">Premiere Pro</span>
+        <span class="tool">Photoshop</span>
+      </div>
+    </div>
+    <div class="proj-media-box fade-right">
+      <a class="yt-thumb-link" href="https://youtu.be/WcT2BXrZhlg" target="_blank" rel="noopener" aria-label="مشاهدة الفيديو على YouTube">
+        <img src="https://img.youtube.com/vi/WcT2BXrZhlg/maxresdefault.jpg" alt="يوم التأسيس — أكاديمية أنس">
+        <div class="yt-play-overlay">
+          <i class="fab fa-youtube"></i>
+          <span>مشاهدة على YouTube</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- 4. قصور العز -->
+<section class="proj-section" data-cat="motion">
+  <div class="proj-inner">
+    <div class="proj-info-block fade-left">
+      <div class="proj-num">04</div>
+      <div class="proj-cat">Motion Graphics · Documentary</div>
+      <h2 class="proj-title">قصور العز — التاريخ السعودي</h2>
+      <p class="proj-desc">
+        فيديو موشن جرافيك توثيقي تاريخي يتناول قصر سلوى — أحد أقدم وأهم القصور في
+        التاريخ السعودي. يجمع المشروع بين البحث التاريخي والتصميم الحركي الراقي لنقل
+        قيمة وأهمية هذا الإرث الحضاري بصرياً.
+      </p>
+      <div class="proj-tools">
+        <span class="tool">After Effects</span>
+        <span class="tool">Premiere Pro</span>
+        <span class="tool">Illustrator</span>
+        <span class="tool">Audition</span>
+      </div>
+    </div>
+    <div class="proj-media-box fade-right">
+      <a class="yt-thumb-link" href="https://youtu.be/qgpaKgbGMJQ" target="_blank" rel="noopener" aria-label="مشاهدة الفيديو على YouTube">
+        <img src="https://img.youtube.com/vi/qgpaKgbGMJQ/maxresdefault.jpg" alt="قصور العز — التاريخ السعودي">
+        <div class="yt-play-overlay">
+          <i class="fab fa-youtube"></i>
+          <span>مشاهدة على YouTube</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- 5. 52 ساعة تدريب -->
+<section class="proj-section" data-cat="motion">
+  <div class="proj-inner">
+    <div class="proj-info-block fade-left">
+      <div class="proj-num">05</div>
+      <div class="proj-cat">Motion Graphics · Educational</div>
+      <h2 class="proj-title">52 ساعة تدريب</h2>
+      <p class="proj-desc">
+        فيديو موشن جرافيك تعليمي وتحفيزي يوثق برنامجاً تدريبياً مكثفاً مدته 52 ساعة.
+        يستخدم العمل عناصر بصرية ديناميكية وخطوطاً حركية جذابة لتوصيل رسالة تحفيزية
+        وإبراز قيمة البرنامج التدريبي.
+      </p>
+      <div class="proj-tools">
+        <span class="tool">After Effects</span>
+        <span class="tool">Premiere Pro</span>
+        <span class="tool">Audition</span>
+      </div>
+    </div>
+    <div class="proj-media-box fade-right">
+      <video src="motion graphic designer/Portfolio/52 ساعة تدريب.mp4"
+             autoplay controls muted loop playsinline preload="auto"></video>
+    </div>
+  </div>
+</section>
+
+<!-- 6. بطاقات البورتفوليو -->
+<section class="proj-section" data-cat="animation">
+  <div class="proj-inner">
+    <div class="proj-info-block fade-left">
+      <div class="proj-num">06</div>
+      <div class="proj-cat">Animation · GIF Series</div>
+      <h2 class="proj-title">بطاقات البورتفوليو المتحركة</h2>
+      <p class="proj-desc">
+        سلسلة من أربع بطاقات تعريفية متحركة مصممة خصيصاً لملف الأعمال الشخصي.
+        تتميز كل بطاقة بحركة سلسة وهوية بصرية متسقة، مما يعكس الاحترافية والاهتمام
+        بأدق التفاصيل في التصميم الحركي.
+      </p>
+      <div class="proj-tools">
+        <span class="tool">After Effects</span>
+        <span class="tool">Photoshop</span>
+        <span class="tool">Illustrator</span>
+      </div>
+    </div>
+    <div class="proj-media-box fade-right" style="aspect-ratio:auto;padding:1rem;background:var(--bg2);">
+      <div class="gif-grid">
+        <img src="motion graphic designer/Portfolio/cards-for-my-portfolio-تقسيم-0١.gif" alt="Portfolio Card 1" loading="lazy">
+        <img src="motion graphic designer/Portfolio/cards-for-my-portfolio-تقسيم-0٢.gif" alt="Portfolio Card 2" loading="lazy">
+        <img src="motion graphic designer/Portfolio/cards-for-my-portfolio-تقسيم-0٣.gif" alt="Portfolio Card 3" loading="lazy">
+        <img src="motion graphic designer/Portfolio/cards-for-my-portfolio-تقسيم-0٤.gif" alt="Portfolio Card 4" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Comp 1_7 -->
+<section class="proj-section" data-cat="animation">
+  <div class="proj-inner">
+    <div class="proj-info-block fade-left">
+      <div class="proj-num">07</div>
+      <div class="proj-cat">Animation · Composition</div>
+      <h2 class="proj-title">تكوين حركي — Composition I</h2>
+      <p class="proj-desc">
+        تكوين حركي إبداعي يجمع بين عناصر بصرية متعددة في مشهد متكامل ومتناسق.
+        يُظهر هذا العمل قدرة عالية على التحكم في التوقيت والحركة وتناسق الطبقات
+        البصرية داخل بيئة After Effects.
+      </p>
+      <div class="proj-tools">
+        <span class="tool">After Effects</span>
+        <span class="tool">Motion 2</span>
+        <span class="tool">Expressions</span>
+      </div>
+    </div>
+    <div class="proj-media-box fade-right">
+      <video src="motion graphic designer/Portfolio/Comp 1_7.mp4"
+             autoplay controls muted loop playsinline preload="auto"></video>
+    </div>
+  </div>
+</section>
+
+<!-- 8. Comp 1_4 GIF -->
+<section class="proj-section" data-cat="animation">
+  <div class="proj-inner">
+    <div class="proj-info-block fade-left">
+      <div class="proj-num">08</div>
+      <div class="proj-cat">Animation · GIF</div>
+      <h2 class="proj-title">تكوين حركي — Composition II</h2>
+      <p class="proj-desc">
+        تكوين حركي ثاني يستعرض أسلوباً مختلفاً في البناء البصري وتصميم الحركة.
+        يتميز هذا العمل بتأثيرات متقدمة وانتقالات سلسة تعكس مستوى احترافياً عالياً
+        في فن الموشن جرافيك.
+      </p>
+      <div class="proj-tools">
+        <span class="tool">After Effects</span>
+        <span class="tool">Photoshop</span>
+        <span class="tool">Expressions</span>
+      </div>
+    </div>
+    <div class="proj-media-box fade-right">
+      <div class="yt-placeholder">
+        <i class="fab fa-youtube"></i>
+        <div class="yt-label">ارفعي الـ GIF على YouTube أو Giphy ثم ضعي الرابط هنا</div>
+        <div class="yt-code">youtube.com/watch?v=<strong>YOUR_VIDEO_ID</strong></div>
+      </div>
+      <!-- بعد الرفع:
+      <iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID?rel=0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture"
+              allowfullscreen></iframe>
+      -->
+    </div>
+  </div>
+</section>
+
+<!-- 9. Webdoor Brand Identity -->
+<section class="proj-section" data-cat="brand motion">
+  <div class="proj-inner">
+    <div class="proj-info-block fade-left">
+      <div class="proj-num">09</div>
+      <div class="proj-cat">Brand Identity · Motion</div>
+      <h2 class="proj-title">هوية Webdoor البصرية — مشروع التخرج</h2>
+      <p class="proj-desc">
+        مشروع التخرج من أكاديمية أنس للفنون البصرية — هوية بصرية متكاملة لمنصة Webdoor
+        لبناء المواقع الإلكترونية. يشمل المشروع: تصميم الشعار، دليل الهوية البصرية،
+        وفيديو ترويجي متكامل رسماً وتحريكاً بأسلوب موشن جرافيك احترافي.
+      </p>
+      <div class="proj-tools">
+        <span class="tool">After Effects</span>
+        <span class="tool">Premiere Pro</span>
+        <span class="tool">Illustrator</span>
+        <span class="tool">Audition</span>
+        <span class="tool">Newton Plugin</span>
+        <span class="tool">SF Caddy</span>
+      </div>
+    </div>
+    <div class="proj-media-box pdf-box fade-right">
+      <i class="fas fa-file-pdf"></i>
+      <p style="font-size:.9rem;color:var(--text2);text-align:center;">دليل الهوية البصرية — Webdoor Brand Guide</p>
+      <a href="motion graphic designer/CV/مشروع Webdoor - دليل الهوية البصرية والتفاصيل الكاملة - 2023.pdf" target="_blank">
+        <i class="fas fa-download"></i> عرض الملف
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- 10. Cairo Brand Identity -->
+<section class="proj-section" data-cat="brand">
+  <div class="proj-inner">
+    <div class="proj-info-block fade-left">
+      <div class="proj-num">10</div>
+      <div class="proj-cat">Brand Identity</div>
+      <h2 class="proj-title">هوية كايرو البصرية</h2>
+      <p class="proj-desc">
+        دليل شامل لإرشادات استخدام الهوية البصرية لمشروع كايرو. يتضمن الدليل
+        معايير استخدام الشعار، الألوان الأساسية والثانوية، الخطوط المعتمدة،
+        وأمثلة تطبيقية لضمان الاتساق والاحترافية في جميع مواد التواصل البصري.
+      </p>
+      <div class="proj-tools">
+        <span class="tool">Illustrator</span>
+        <span class="tool">Photoshop</span>
+        <span class="tool">Brand Design</span>
+      </div>
+    </div>
+    <div class="proj-media-box pdf-box fade-right">
+      <i class="fas fa-file-pdf"></i>
+      <p style="font-size:.9rem;color:var(--text2);text-align:center;">إرشادات استخدام الهوية البصرية — كايرو</p>
+      <a href="motion graphic designer/Portfolio/نسخة من إرشادات إستخدام الهوية البصرية _كايرو copy.pdf" target="_blank">
+        <i class="fas fa-download"></i> عرض الملف
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- 11. VID-20231029 -->
+<section class="proj-section" data-cat="motion animation">
+  <div class="proj-inner">
+    <div class="proj-info-block fade-left">
+      <div class="proj-num">11</div>
+      <div class="proj-cat">Motion Graphics</div>
+      <h2 class="proj-title">مشروع أكتوبر 2023</h2>
+      <p class="proj-desc">
+        مشروع موشن جرافيك منجز خلال شهر أكتوبر 2023، يعكس التطور المستمر
+        في مهارات التصميم الحركي واستخدام الأدوات الاحترافية في After Effects.
+      </p>
+      <div class="proj-tools">
+        <span class="tool">After Effects</span>
+        <span class="tool">Premiere Pro</span>
+      </div>
+    </div>
+    <div class="proj-media-box fade-right">
+      <video src="motion graphic designer/Portfolio/VID-20231029-WA0118.mp4"
+             autoplay controls muted loop playsinline preload="auto"></video>
+    </div>
+  </div>
+</section>
+
+<!-- 12. VID-20240221 -->
+<section class="proj-section" data-cat="motion animation">
+  <div class="proj-inner">
+    <div class="proj-info-block fade-left">
+      <div class="proj-num">12</div>
+      <div class="proj-cat">Motion Graphics</div>
+      <h2 class="proj-title">مشروع فبراير 2024</h2>
+      <p class="proj-desc">
+        مشروع موشن جرافيك إبداعي من عام 2024، يُظهر تطوراً ملحوظاً في أسلوب
+        التصميم الحركي ومستوى التفاصيل والإتقان في كل عنصر من عناصر التكوين البصري.
+      </p>
+      <div class="proj-tools">
+        <span class="tool">After Effects</span>
+        <span class="tool">Premiere Pro</span>
+      </div>
+    </div>
+    <div class="proj-media-box fade-right">
+      <video src="motion graphic designer/Portfolio/VID-20240221-WA0057.mp4"
+             autoplay controls muted loop playsinline preload="auto"></video>
+    </div>
+  </div>
+</section>
+
+<!-- 13. VID-20240803 -->
+<section class="proj-section" data-cat="motion animation">
+  <div class="proj-inner">
+    <div class="proj-info-block fade-left">
+      <div class="proj-num">13</div>
+      <div class="proj-cat">Motion Graphics</div>
+      <h2 class="proj-title">مشروع أغسطس 2024</h2>
+      <p class="proj-desc">
+        مشروع من أغسطس 2024 يعكس مرحلة نضج فنية واضحة في مسيرة التصميم الحركي.
+        يتميز العمل بتفاصيل دقيقة وتوازن بصري مدروس يبرز احترافية التنفيذ.
+      </p>
+      <div class="proj-tools">
+        <span class="tool">After Effects</span>
+        <span class="tool">Premiere Pro</span>
+        <span class="tool">Illustrator</span>
+      </div>
+    </div>
+    <div class="proj-media-box fade-right">
+      <video src="motion graphic designer/Portfolio/VID-20240803-WA0018.mp4"
+             autoplay controls muted loop playsinline preload="auto"></video>
+    </div>
+  </div>
+</section>
+
+<!-- 14. VID-20240920 -->
+<section class="proj-section" data-cat="motion animation">
+  <div class="proj-inner">
+    <div class="proj-info-block fade-left">
+      <div class="proj-num">14</div>
+      <div class="proj-cat">Motion Graphics</div>
+      <h2 class="proj-title">مشروع سبتمبر 2024</h2>
+      <p class="proj-desc">
+        آخر الأعمال المنجزة خلال عام 2024 — مشروع موشن جرافيك يجسّد المستوى
+        الاحترافي الذي وصلت إليه من خلال سنوات من الممارسة والتطوير المستمر
+        في مجال التصميم الحركي.
+      </p>
+      <div class="proj-tools">
+        <span class="tool">After Effects</span>
+        <span class="tool">Premiere Pro</span>
+        <span class="tool">Audition</span>
+      </div>
+    </div>
+    <div class="proj-media-box fade-right">
+      <video src="motion graphic designer/Portfolio/VID-20240920-WA0041.mp4"
+             autoplay controls muted loop playsinline preload="auto"></video>
+    </div>
+  </div>
+</section>
+
+<!-- 15. Photos Gallery -->
+<section class="proj-section" data-cat="design">
+  <div class="proj-inner">
+    <div class="proj-info-block fade-left">
+      <div class="proj-num">15</div>
+      <div class="proj-cat">Design · Photography</div>
+      <h2 class="proj-title">لقطات من الأعمال</h2>
+      <p class="proj-desc">
+        مجموعة من الصور الملتقطة التي توثّق أعمال التصميم والحركة بأسلوب بصري متميز.
+        كل صورة تحكي قصة إبداعية تعكس روح الفنانة وأسلوبها الفريد في التصميم الحركي
+        وبناء الهوية البصرية.
+      </p>
+      <div class="proj-tools">
+        <span class="tool">Photoshop</span>
+        <span class="tool">Lightroom</span>
+        <span class="tool">After Effects</span>
+      </div>
+    </div>
+    <div class="proj-media-box fade-right" id="galleryBox">
+      <div class="photo-gallery" id="photoGallery">
+        <img src="motion graphic designer/Photos/photo_2025-10-30_15-34-03.jpg"   alt="لقطة 1" loading="lazy">
+        <img src="motion graphic designer/Photos/photo_2025-10-30_15-34-04.jpg"   alt="لقطة 2" loading="lazy">
+        <img src="motion graphic designer/Photos/photo_2025-10-30_15-34-05.jpg"   alt="لقطة 3" loading="lazy">
+        <img src="motion graphic designer/Photos/photo_2025-10-30_15-34-05 .jpg"  alt="لقطة 4" loading="lazy">
+        <img src="motion graphic designer/Photos/photo_2025-10-30_15-34-05 B.jpg" alt="لقطة 5" loading="lazy">
+        <img src="motion graphic designer/Photos/photo_2025-10-30_15-34-05 M.jpg" alt="لقطة 6" loading="lazy">
+        <img src="motion graphic designer/Photos/photo_2025-10-30_15-34-05 V.jpg" alt="لقطة 7" loading="lazy">
+      </div>
+      <div class="gallery-expand-hint"><i class="fas fa-expand-alt"></i> اضغط لعرض جميع الصور</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer class="footer">
+  <img src="imgs-logo/main-logo.jpeg" alt="Purples" class="footer-logo-img">
+  <div class="footer-txt">© 2025 Munirah Hamza · Motion Graphic Designer · All rights reserved</div>
+  <div class="footer-social">
+    <a href="#" class="social-icon" title="Instagram" target="_blank"><i class="fab fa-instagram"></i></a>
+    <a href="#" class="social-icon" title="Behance"   target="_blank"><i class="fab fa-behance"></i></a>
+    <a href="#" class="social-icon" title="LinkedIn"  target="_blank"><i class="fab fa-linkedin-in"></i></a>
+  </div>
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="certificates.html">Certificates</a>
+    <a href="index.html#cv">Resume</a>
+    <a href="index.html#contact">Contact</a>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <i class="fas fa-chevron-up"></i>
+</button>
+
+<!-- ══ GALLERY FULL MODAL ══ -->
+<div class="gallery-modal" id="galleryModal">
+  <div class="gallery-modal-inner">
+    <button class="modal-close-btn" id="galleryModalClose"><i class="fas fa-times"></i></button>
+    <p class="gallery-modal-title">لقطات من الأعمال — ٧ صور</p>
+    <div class="gallery-modal-grid">
+      <img src="motion graphic designer/Photos/photo_2025-10-30_15-34-03.jpg"   alt="لقطة 1" data-index="0">
+      <img src="motion graphic designer/Photos/photo_2025-10-30_15-34-04.jpg"   alt="لقطة 2" data-index="1">
+      <img src="motion graphic designer/Photos/photo_2025-10-30_15-34-05.jpg"   alt="لقطة 3" data-index="2">
+      <img src="motion graphic designer/Photos/photo_2025-10-30_15-34-05 .jpg"  alt="لقطة 4" data-index="3">
+      <img src="motion graphic designer/Photos/photo_2025-10-30_15-34-05 B.jpg" alt="لقطة 5" data-index="4">
+      <img src="motion graphic designer/Photos/photo_2025-10-30_15-34-05 M.jpg" alt="لقطة 6" data-index="5">
+      <img src="motion graphic designer/Photos/photo_2025-10-30_15-34-05 V.jpg" alt="لقطة 7" data-index="6">
+    </div>
+  </div>
+</div>
+
+<!-- ══ LIGHTBOX ══ -->
+<div class="lightbox" id="lightbox">
+  <button class="lb-btn lb-close" id="lbClose"><i class="fas fa-times"></i></button>
+  <button class="lb-btn lb-prev"  id="lbPrev"><i class="fas fa-chevron-left"></i></button>
+  <button class="lb-btn lb-next"  id="lbNext"><i class="fas fa-chevron-right"></i></button>
+  <img src="" alt="" id="lbImg">
+  <div class="lb-counter" id="lbCounter">1 / 7</div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

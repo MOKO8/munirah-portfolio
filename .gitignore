@@ -1,0 +1,14 @@
+# Large video/gif files — too big for GitHub (upload to YouTube instead)
+motion graphic designer/Portfolio/الاعلان الترويجي الطويل.mp4
+motion graphic designer/Portfolio/مشاركتي ليوم التأسيس في أكاديمية أنس.mp4
+motion graphic designer/Portfolio/ قصور العز   يعتبر قصر سلوى من أقدم القصور التاريخية وذو قيمة عظيمة في التاريخ السعودي.mp4
+motion graphic designer/Portfolio/Comp 1_4.gif
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+*.log
